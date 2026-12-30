@@ -1,14 +1,44 @@
 {
-  "distribution": "public-shell",
+  "distribution": "public-demo",
   "subtitle": "系统学习经典思维模型，让知识真正用于思考与行动。",
-  "categories": [],
-  "models": [],
+  "categories": [
+    "原创体验样本"
+  ],
+  "models": [
+    {
+      "id": "DEMO001",
+      "name": "小步验证回路",
+      "category": "原创体验样本",
+      "status": "D",
+      "statusText": "公开体验样本 · 非正式122模型",
+      "contentStatus": "本站独立原创内容",
+      "productStatus": "网页与PDF体验版本1.0",
+      "reason": "仅用于网站阅读体验，不代表经验证的科学理论，不计入正式模型完成数。",
+      "definition": "把模糊的改进愿望，变成一次可撤回、可观察的小尝试。",
+      "tags": [
+        "实践",
+        "学习",
+        "记录"
+      ],
+      "scenarios": [
+        "个人资料整理等低风险、可逆的小改进"
+      ],
+      "related": [],
+      "updated": "2026-12-30",
+      "resources": {
+        "cardHTML": "/demo-card.html",
+        "extendedHTML": "/demo-extended.html",
+        "cardPDF": "/demo-card.pdf",
+        "extendedPDF": "/demo-extended.pdf"
+      }
+    }
+  ],
   "stats": {
-    "total": 0,
-    "historicalCompleted": 0,
+    "total": 1,
     "formal": 0,
     "preview": 0,
     "unavailable": 0,
-    "readable": 0
+    "readable": 1,
+    "samples": 1
   }
 }
