@@ -4,3 +4,6 @@ body{font-size:16px}.intro{font-size:17px;line-height:1.9;color:#455969}.eyebrow
 @media(max-width:640px){body{font-size:15px}.hero{padding-top:38px;gap:30px}.hero h1{font-size:43px}.intro{font-size:16px}.hero-art{box-shadow:6px 6px 0 #e8e5db}.model-card h3{font-size:24px}.model-card .summary{min-height:0}.catalog-scopes{gap:7px}.catalog-scopes a{font-size:13px;padding:7px 10px}.immersive .reader-controls{padding:8px;gap:6px}.immersive .reader-actions{font-size:12px}.immersive .reader-caption{font-size:12px;padding:6px 10px}.section-title{align-items:start}.section-title>a{flex-shrink:0}}
 
 .hero-art .eyebrow{color:#c5d0da}
+
+/* Public demo card is light inside the dark hero panel. */
+.hero-art .model-card h3{color:#12304a}
